@@ -1,0 +1,126 @@
+<section class="skills section" id="skills">
+  <div class="section-heading">
+    <div class="section-label">SKILLS & INTERESTS</div>
+    <h2>Things I’m learning.</h2>
+    <p>A growing set of interests shaped by study and hands-on practice.</p>
+  </div>
+
+  <div class="skill-grid">
+    <article class="skill">
+      <span class="skill-number">01</span>
+      <h3>IS Student</h3>
+      <p>Connecting people, business processes, and information technology.</p>
+    </article>
+    <article class="skill">
+      <span class="skill-number">02</span>
+      <h3>Web development</h3>
+      <p>Learning to create useful and accessible experiences on the web.</p>
+    </article>
+    <article class="skill">
+      <span class="skill-number">03</span>
+      <h3>Project building</h3>
+      <p>Turning classwork and new ideas into small, practical projects.</p>
+    </article>
+    <article class="skill">
+      <span class="skill-number">04</span>
+      <h3>Problem solving</h3>
+      <p>Breaking questions down, testing an approach, and learning as I go.</p>
+    </article>
+    <article class="skill">
+      <span class="skill-number">05</span>
+      <h3>Digital products</h3>
+      <p>Exploring how software can make common tasks easier to understand.</p>
+    </article>
+    <article class="skill">
+      <span class="skill-number">06</span>
+      <h3>Continuous learning</h3>
+      <p>Building a stronger foundation with every new project and lesson.</p>
+    </article>
+  </div>
+</section>
+
+<style>
+  .skills {
+    padding-block: 16px 110px;
+  }
+
+  .section-heading {
+    margin-bottom: 36px;
+    text-align: center;
+  }
+
+  .section-label {
+    color: #777b82;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+
+  h2 {
+    margin: 18px 0 12px;
+    color: #202124;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 650;
+    letter-spacing: -0.07em;
+    line-height: 1.05;
+  }
+
+  .section-heading > p {
+    margin: 0;
+    color: #73777d;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid #d5d6d9;
+    border-left: 1px solid #d5d6d9;
+  }
+
+  .skill {
+    min-height: 180px;
+    padding: 23px 24px;
+    border-right: 1px solid #d5d6d9;
+    border-bottom: 1px solid #d5d6d9;
+  }
+
+  .skill-number {
+    color: #777b82;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+  }
+
+  .skill h3 {
+    margin: 20px 0 8px;
+    color: #242529;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -0.035em;
+  }
+
+  .skill p {
+    max-width: 290px;
+    margin: 0;
+    color: #72767d;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 720px) {
+    .skill-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skill {
+      min-height: 170px;
+      padding: 18px;
+    }
+  }
+
+  @media (max-width: 460px) {
+    .skill-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

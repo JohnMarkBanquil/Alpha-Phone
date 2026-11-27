@@ -1,0 +1,171 @@
+---
+import SiteShell from '../components/SiteShell.astro';
+---
+
+<SiteShell
+  title="Contact | Study buddy"
+  description="Connect with John Mark Banquil and explore his student projects."
+>
+  <section class="contact-page">
+    <div class="section-label"><span>LET’S CONNECT</span> · CONTACT</div>
+    <h1>Have an idea<br />or a question<span>?</span></h1>
+    <p class="contact-intro">
+      I’m always glad to connect, talk about a project, or hear what you’re
+      building. Visit my GitHub profile to explore my work and get in touch.
+    </p>
+
+    <div class="contact-options">
+      <a
+        class="contact-card primary"
+        href="https://github.com/JohnMarkBanquil"
+        target="_blank"
+        rel="noreferrer"
+      >
+        <span class="option-label">GITHUB PROFILE</span>
+        <strong>JohnMarkBanquil</strong>
+        <span class="option-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a
+        class="contact-card"
+        href="https://github.com/JohnMarkBanquil?tab=repositories"
+        target="_blank"
+        rel="noreferrer"
+      >
+        <span class="option-label">MY PROJECTS</span>
+        <strong>Browse all repositories</strong>
+        <span class="option-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <a href="/" class="back-link"><span aria-hidden="true">←</span> Back to the portfolio</a>
+  </section>
+</SiteShell>
+
+<style>
+  .contact-page {
+    width: min(640px, 100%);
+    min-height: min(680px, calc(100vh - 185px));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-inline: auto;
+    padding: 72px 24px 88px;
+    text-align: center;
+  }
+
+  .section-label {
+    color: #777b82;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+  }
+
+  .section-label span {
+    color: #202124;
+  }
+
+  h1 {
+    margin: 24px 0 16px;
+    color: #202124;
+    font-size: clamp(56px, 9vw, 92px);
+    font-weight: 680;
+    letter-spacing: -0.08em;
+    line-height: 0.94;
+  }
+
+  h1 span {
+    color: #202124;
+  }
+
+  .contact-intro {
+    max-width: 510px;
+    margin: 6px 0 30px;
+    color: #73777d;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .contact-options {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .contact-card {
+    min-height: 145px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 12px;
+    padding: 22px;
+    border: 1px solid #d5d6d9;
+    border-radius: 12px;
+    background: #fff;
+    color: #202124;
+    text-decoration: none;
+    transition: transform 160ms ease, border-color 160ms ease;
+  }
+
+  .contact-card:hover {
+    transform: translateY(-3px);
+    border-color: #85898e;
+  }
+
+  .contact-card.primary {
+    border-color: #202124;
+    background: #202124;
+    color: #fff;
+  }
+
+  .option-label {
+    color: #777b82;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+  }
+
+  .contact-card strong {
+    font-size: 18px;
+    letter-spacing: -0.035em;
+  }
+
+  .option-arrow {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: #202124;
+    font-size: 16px;
+  }
+
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    align-self: center;
+    margin-top: 28px;
+    color: #58616d;
+    font-size: 12px;
+    font-weight: 650;
+    text-decoration-color: #202124;
+    text-underline-offset: 4px;
+  }
+
+  .back-link span {
+    color: #202124;
+  }
+
+  @media (max-width: 560px) {
+    .contact-page {
+      min-height: auto;
+      padding: 72px 16px;
+    }
+
+    .contact-options {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

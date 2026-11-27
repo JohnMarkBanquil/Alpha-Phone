@@ -1,16 +1,33 @@
 ---
+import SiteShell from '../components/SiteShell.astro';
+import Hero from '../components/sections/Hero.astro';
+import About from '../components/sections/About.astro';
+import Services from '../components/sections/Services.astro';
+import Projects from '../components/sections/Projects.astro';
+import Process from '../components/sections/Process.astro';
+import Contact from '../components/sections/Contact.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<SiteShell>
+  <div class="page-content">
+    <Hero />
+    <About />
+    <Services />
+    <Projects />
+    <Process />
+    <Contact />
+  </div>
+</SiteShell>
+
+<style>
+  .page-content {
+    width: min(1120px, calc(100% - 48px));
+    margin-inline: auto;
+  }
+
+  @media (max-width: 620px) {
+    .page-content {
+      width: min(100% - 32px, 1120px);
+    }
+  }
+</style>

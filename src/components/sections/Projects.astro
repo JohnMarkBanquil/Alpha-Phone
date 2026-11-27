@@ -1,0 +1,234 @@
+---
+const projects = [
+  { name: 'Alpha-Phone', type: 'WEB PROJECT', href: 'https://github.com/JohnMarkBanquil/Alpha-Phone' },
+  { name: 'Banquill', type: 'TYPESCRIPT', href: 'https://github.com/JohnMarkBanquil/Banquill' },
+  { name: 'PHONE--HUB', type: 'HTML PROJECT', href: 'https://github.com/JohnMarkBanquil/PHONE--HUB' },
+  { name: 'johnmark-tailwind', type: 'HTML PROJECT', href: 'https://github.com/JohnMarkBanquil/johnmark-tailwind' },
+  { name: 'ccad-26-27', type: 'COURSEWORK', href: 'https://github.com/JohnMarkBanquil/ccad-26-27' },
+  { name: 'banquil-portfolio', type: 'PORTFOLIO', href: 'https://github.com/JohnMarkBanquil/banquil-portfolio' },
+];
+---
+
+<section class="work section" id="work">
+  <div class="section-heading">
+    <div class="section-label">SELECTED WORK</div>
+    <h2>Projects in progress.</h2>
+    <p>A few things I’ve been exploring, building, and learning from.</p>
+  </div>
+
+  <div class="project-grid">
+    {projects.map((project, index) => (
+      <a class="project-card" href={project.href} target="_blank" rel="noreferrer">
+        <div class="project-preview" aria-hidden="true">
+          <div class="preview-bar"><i></i><i></i><i></i><span>{project.name}</span></div>
+          <div class="preview-content">
+            <span class="preview-index">0{index + 1}</span>
+            <span class="preview-title">{project.name}</span>
+            <span class="preview-line"></span>
+            <span class="preview-line short"></span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div>
+            <span class="project-type">{project.type}</span>
+            <h3>{project.name}</h3>
+          </div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <p>View the repository and project details on GitHub.</p>
+      </a>
+    ))}
+  </div>
+
+  <a
+    class="all-projects"
+    href="https://github.com/JohnMarkBanquil?tab=repositories"
+    target="_blank"
+    rel="noreferrer"
+  >
+    View all GitHub repositories <span aria-hidden="true">→</span>
+  </a>
+</section>
+
+<style>
+  .work {
+    padding-block: 18px 112px;
+  }
+
+  .section-heading {
+    margin-bottom: 36px;
+    text-align: center;
+  }
+
+  .section-label {
+    color: #777b82;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+
+  .section-heading h2 {
+    margin: 18px 0 12px;
+    color: #202124;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 650;
+    letter-spacing: -0.07em;
+    line-height: 1.05;
+  }
+
+  .section-heading p {
+    margin: 0;
+    color: #73777d;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .project-card {
+    display: block;
+    padding: 12px;
+    border: 1px solid #d5d6d9;
+    border-radius: 14px;
+    background: #fff;
+    color: #202124;
+    text-decoration: none;
+    transition: border-color 160ms ease, transform 160ms ease;
+  }
+
+  .project-card:hover {
+    transform: translateY(-3px);
+    border-color: #85898e;
+  }
+
+  .project-preview {
+    height: 190px;
+    overflow: hidden;
+    border: 1px solid #dedfe2;
+    border-radius: 9px;
+    background: #f5f5f6;
+  }
+
+  .preview-bar {
+    height: 27px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 9px;
+    border-bottom: 1px solid #dedfe2;
+    color: #777b82;
+    font-family: "Courier New", monospace;
+    font-size: 9px;
+  }
+
+  .preview-bar i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #c4c6ca;
+  }
+
+  .preview-bar span {
+    margin-left: 7px;
+  }
+
+  .preview-content {
+    height: 162px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #202124;
+  }
+
+  .preview-index {
+    color: #777b82;
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+  }
+
+  .preview-title {
+    font-size: clamp(14px, 1.55vw, 20px);
+    font-weight: 650;
+    letter-spacing: -0.045em;
+  }
+
+  .preview-line {
+    width: 52%;
+    height: 4px;
+    border-radius: 4px;
+    background: #dedfe2;
+  }
+
+  .preview-line.short {
+    width: 34%;
+  }
+
+  .project-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 17px 5px 5px;
+  }
+
+  .project-type {
+    color: #777b82;
+    font-size: 9px;
+    letter-spacing: 0.08em;
+  }
+
+  .project-info h3 {
+    margin: 7px 0 0;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.04em;
+  }
+
+  .project-arrow {
+    color: #44474c;
+    font-size: 17px;
+  }
+
+  .project-card > p {
+    margin: 7px 5px 5px;
+    color: #73777d;
+    font-size: 12px;
+  }
+
+  .all-projects {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    width: fit-content;
+    margin: 28px auto 0;
+    color: #202124;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .all-projects span {
+    font-size: 17px;
+  }
+
+  @media (max-width: 860px) {
+    .project-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 560px) {
+    .project-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .project-preview {
+      height: 210px;
+    }
+  }
+</style>
